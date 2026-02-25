@@ -1,0 +1,1 @@
+Wanderlust is a full-stack web application inspired by Airbnb that allows users to explore, list, review, and book unique accommodations. The platform enables hosts to share their properties and travelers to discover stays based on location and preferences.
